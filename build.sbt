@@ -5,7 +5,7 @@ import scoverage.ScoverageKeys
 val appName = "customs-financials-documents-frontend"
 
 val silencerVersion = "1.7.16"
-val scala3_3_5      = "3.3.5"
+val scala3Version      = "3.3.6"
 
 val testDirectory            = "test"
 val scalaStyleConfigFile     = "scalastyle-config.xml"
@@ -14,7 +14,7 @@ val testScalaStyleConfigFile = "test-scalastyle-config.xml"
 Global / lintUnusedKeysOnLoad := false
 
 ThisBuild / majorVersion := 0
-ThisBuild / scalaVersion := scala3_3_5
+ThisBuild / scalaVersion := scala3Version
 
 lazy val scalastyleSettings = Seq(
   scalastyleConfig := baseDirectory.value / scalaStyleConfigFile,
